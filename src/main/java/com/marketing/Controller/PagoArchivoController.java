@@ -441,6 +441,8 @@ public class PagoArchivoController {
 				xFechaPago = sheet.getCell(0, indiceFila);
 				xVrPago = sheet.getCell(1, indiceFila);
 				xIdDcto = sheet.getCell(2, indiceFila);
+				
+				System.out.println("PROCESANDO DOCUMENTO " + xIdDcto);
 
 
 				//
